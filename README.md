@@ -81,3 +81,4 @@ Jangan ragu buat ngobrol atau nyapa aku lewat platform di bawah ini ya! Terbuka 
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=Kzmmjgm&label=PROFILE+VIEWS&color=161b22&style=flat-square" alt="Profile views" />
 </p>
+
