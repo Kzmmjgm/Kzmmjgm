@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="assets/frutiger-full-desktop.webp" width="100%" alt="Kazumi Majigami — 60fps Full Frutiger Aero Windows XP GitHub Profile" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/frutiger-full-desktop-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/frutiger-full-desktop.webp" />
+    <img src="assets/frutiger-full-desktop.webp" width="100%" alt="Kazumi Majigami — Frutiger Aero Windows XP & Vista Dark Desktop" />
+  </picture>
   <br /><br />
   <a href="https://github.com/Kzmmjgm/remotion-video-portfolio"><img src="https://img.shields.io/badge/▶%20Remotion%20Video%20Portfolio-0284C7?style=for-the-badge&logo=react&logoColor=white" alt="Remotion Video Portfolio"/></a>
   <a href="https://www.linkedin.com/in/hugoogp/"><img src="https://img.shields.io/badge/LinkedIn-0078D7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
